@@ -330,15 +330,3 @@ footer {
         grid-template-columns: 1fr;
     }
 }
-
-.employee-grid img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-
-    .employee-grid img {
-        width: 150px;
-        height: 150px;
-        object-fit: cover;
-    }
-}
