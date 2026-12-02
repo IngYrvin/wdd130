@@ -126,30 +126,23 @@
     object-fit: cover;
 }
 
+/* Mobile Devices */
+.employee-grid img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
 .employee-grid figcaption {
     margin-top: 8px;
 }
 
 /* Mobile Devices */
-/* Mobile Responsive Design */
-
 @media (max-width: 600px) {
 
     .contact-container,
     .employee-grid,
     .form-row {
         grid-template-columns: 1fr;
-    }
-}
-
-.employee-grid img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-
-    .employee-grid img {
-        width: 150px;
-        height: 150px;
-        object-fit: cover;
     }
 }
