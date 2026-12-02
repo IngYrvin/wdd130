@@ -321,10 +321,11 @@ footer {
 }
 
 /* Mobile Devices */
-
 @media (max-width: 600px) {
 
     .contact-container,
     .employee-grid,
-    .form-row grid-template-columns:1fr;
+    .form-row {
+        grid-template-columns: 1fr;
+    }
 }
